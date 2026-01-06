@@ -1,26 +1,167 @@
 @import "tailwindcss";
+@import "reactflow/dist/style.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+ 
+
+html, body {
+  background: #0b0f14;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.react-flow__background {
+  background-color: #0b0f14;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.react-flow__edge-path {
+  stroke: #6366f1;
+  stroke-width: 1.5;
+}
+
+.text-muted {
+  color: #9ca3af;
+}
+
+.bg-panel {
+  background-color: #111827;
+}
+
+.border-nodeBorder {
+  border-color: #1f2937;
+}
+
+.react-flow__node {
+  box-sizing: border-box;
+  min-width: 280px;
+  max-width: 360px;
+}
+
+/* Prevent inner content from bleeding */
+.react-flow__node * {
+  box-sizing: border-box;
+}
+
+/* Clean scrollbar for dark UI */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #374151;
+  border-radius: 9999px;
+}
+
+/* ============================================
+   OUTPUT NODE STYLES
+   ============================================ */
+
+/* Output Node Shell */
+.output-node-shell {
+  background-color: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.output-node-header {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 0.5rem 0.75rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.output-node-content {
+  padding: 0.75rem;
+}
+
+/* Text Output Container - Original colors */
+.output-text-container {
+  max-height: 300px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+.output-text-content {
+  color: #ffffff;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+/* Better formatting for lists and markdown */
+.output-text-content ul,
+.output-text-content ol {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+}
+
+.output-text-content li {
+  margin: 0.25rem 0;
+}
+
+.output-text-content strong {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.output-text-content em {
+  font-style: italic;
+}
+
+/* Image Output Container */
+.output-image-container {
+  position: relative;
+  width: 100%;
+  min-height: 200px;
+  max-height: 300px;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #1f2937;
+  background-color: #111827;
+}
+
+.output-image {
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Empty State */
+.output-empty-state {
+  text-align: center;
+  padding: 1.5rem;
+  color: #9ca3af;
+  font-size: 0.75rem;
+  border: 1px dashed #1f2937;
+  border-radius: 0.5rem;
+  background-color: transparent;
+}
+
+@keyframes dashmove {
+  to {
+    stroke-dashoffset: -10;
   }
 }
+ 
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+ 
+
+ 
+ 
+
+ 
